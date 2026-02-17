@@ -1,0 +1,40 @@
+html, body {
+background-color: #1e1e1e;
+}
+
+h1 {
+font-family: "monaco", monospace;
+color: #f5f5f5;
+}
+
+h2 {
+font-family: "monaco", monospace;
+color: #f5f5f5;
+}
+
+h3 {
+font-family: "monaco", monospace;
+color: #f5f5f5;
+}
+
+p {
+font-family: 'segoe ui', sans-serif;
+color: #f5f5f5;
+}
+
+ul {
+font-family: 'segoe ui', sans-serif;
+color: #f5f5f5;
+}
+
+button {
+background-color: #22c55e;
+display: block;
+margin-bottom: 5px;
+}
+
+.btn {
+font-style: italic;
+color: #f5f5f5;
+}
+
